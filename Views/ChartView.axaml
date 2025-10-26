@@ -1,0 +1,32 @@
+<UserControl
+    x:Class="Chart_Energy.Views.ChartView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.Avalonia;assembly=LiveChartsCore.SkiaSharpView.Avalonia"
+    xmlns:vm="clr-namespace:Chart_Energy.ViewModels"
+    x:DataType="vm:ChartViewModel">
+
+  <UserControl.DataContext>
+    <vm:ChartViewModel/>
+  </UserControl.DataContext>
+
+  <Grid Margin="12" RowDefinitions="Auto,*">
+
+    <StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="8" HorizontalAlignment="Center">
+      <TextBlock Text="Scale:" VerticalAlignment="Center"/>
+      <ComboBox ItemsSource="{Binding ScaleOptions}"
+                SelectedItem="{Binding Scale, Mode=TwoWay}"
+                MinWidth="120"/>
+
+      <Border Margin="8,0,0,0" Padding="6,2" CornerRadius="6" Background="#0F000000">
+        <TextBlock Text="{Binding SourceName}" />
+      </Border>
+    </StackPanel>
+
+    <lvc:CartesianChart Grid.Row="1"
+                        Series="{Binding ChartSeries}"
+                        XAxes="{Binding XAxes}"
+                        YAxes="{Binding YAxes}"
+                        ZoomMode="X" />
+  </Grid>
+</UserControl>

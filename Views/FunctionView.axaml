@@ -1,0 +1,39 @@
+<UserControl
+xmlns="https://github.com/avaloniaui"
+xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.Avalonia;assembly=LiveChartsCore.SkiaSharpView.Avalonia"
+xmlns:vm="using:Chart_Energy.ViewModels"
+x:Class="Chart_Energy.Views.FunctionView"
+x:DataType="vm:FunctionViewModel">
+
+	<UserControl.DataContext>
+		<vm:FunctionViewModel />
+	</UserControl.DataContext>
+
+	<DockPanel Margin="12">
+		<StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="12">
+			<TextBlock VerticalAlignment="Center" Text="Domain:"/>
+			<TextBlock VerticalAlignment="Center" Text="Start"/>
+			<NumericUpDown Width="120" Value="{Binding Start}" Minimum="-1000" Maximum="1000" Increment="0.5"/>
+			<TextBlock VerticalAlignment="Center" Text="End"/>
+			<NumericUpDown Width="120" Value="{Binding End}" Minimum="-1000" Maximum="1000" Increment="0.5"/>
+			<TextBlock VerticalAlignment="Center" Text="Step"/>
+			<NumericUpDown Width="120" Value="{Binding Step}" Minimum="0.01" Maximum="10" Increment="0.05"/>
+
+			<StackPanel Orientation="Horizontal" Spacing="12" Margin="16,0,0,0">
+				<CheckBox Content="x^2"       IsChecked="{Binding ShowX2}" />
+				<CheckBox Content="sin(x)"    IsChecked="{Binding ShowSin}" />
+				<CheckBox Content="x*sin(x)"  IsChecked="{Binding ShowXSin}" />
+			</StackPanel>
+		</StackPanel>
+
+		<lvc:CartesianChart
+		Series="{Binding Series}"
+		XAxes="{Binding XAxes}"
+		YAxes="{Binding YAxes}"
+		LegendPosition="Bottom"
+		ZoomMode="X"
+		Padding="20"
+		/>
+	</DockPanel>
+</UserControl>
