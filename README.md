@@ -1,6 +1,10 @@
 # 📊 Dynamic Energy Load Chart - Avalonia C#
 
+## Initial Target Sample Overview : 
 <img width="1560" height="1024" alt="image" src="https://github.com/user-attachments/assets/fb8912f0-c584-4380-a5d8-c9b10296a613" />
+
+## Official Target Sample Overview : 
+<img width="646" height="415" alt="image" src="https://github.com/user-attachments/assets/18a3511a-9de4-4cb2-b9ea-c28c9ec2727b" />
 
 
 ## 🧭 Description
@@ -156,3 +160,4 @@ try {
 ```
 
 4. Test on multiple CSV files to **verify robustness and consistency**.
+
