@@ -1,0 +1,83 @@
+<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.Avalonia;assembly=LiveChartsCore.SkiaSharpView.Avalonia"
+    xmlns:vm="using:Chart_Energy.ViewModels"
+    x:Class="Chart_Energy.Views.FunctionView"
+    x:DataType="vm:FunctionViewModel">
+
+  <!-- Définition du contexte de données : ViewModel FunctionViewModel -->
+  <UserControl.DataContext>
+    <vm:FunctionViewModel />
+  </UserControl.DataContext>
+
+  <!-- 
+    Layout principal de la vue : un DockPanel avec 
+    - une barre supérieure de contrôles (paramètres du domaine et fonctions)
+    - un graphique principal (LiveCharts) occupant le reste de l’espace.
+  -->
+  <DockPanel Margin="12">
+
+    <!-- ===========================================================
+         BARRE DE CONTRÔLE SUPÉRIEURE
+         
+         Permet à l’utilisateur de :
+           - définir le domaine d’échantillonnage (Start, End, Step)
+           - activer/désactiver les fonctions à tracer (x², sin(x), x·sin(x))
+    ============================================================ -->
+    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="12">
+
+      <!-- Libellé principal -->
+      <TextBlock VerticalAlignment="Center" Text="Domain:"/>
+
+      <!-- Zone de saisie pour la borne de début -->
+      <TextBlock VerticalAlignment="Center" Text="Start"/>
+      <NumericUpDown Width="120"
+                     Value="{Binding Start}"
+                     Minimum="-1000"
+                     Maximum="1000"
+                     Increment="0.5"/>
+
+      <!-- Zone de saisie pour la borne de fin -->
+      <TextBlock VerticalAlignment="Center" Text="End"/>
+      <NumericUpDown Width="120"
+                     Value="{Binding End}"
+                     Minimum="-1000"
+                     Maximum="1000"
+                     Increment="0.5"/>
+
+      <!-- Zone de saisie pour le pas d’échantillonnage -->
+      <TextBlock VerticalAlignment="Center" Text="Step"/>
+      <NumericUpDown Width="120"
+                     Value="{Binding Step}"
+                     Minimum="0.01"
+                     Maximum="10"
+                     Increment="0.05"/>
+
+      <!-- Groupe de cases à cocher pour choisir les fonctions à afficher -->
+      <StackPanel Orientation="Horizontal" Spacing="12" Margin="16,0,0,0">
+        <CheckBox Content="x²"      IsChecked="{Binding ShowX2}" />
+        <CheckBox Content="sin(x)"  IsChecked="{Binding ShowSin}" />
+        <CheckBox Content="x·sin(x)" IsChecked="{Binding ShowXSin}" />
+      </StackPanel>
+    </StackPanel>
+
+    <!-- ===========================================================
+         GRAPHIQUE PRINCIPAL
+        
+         Affiche les fonctions sélectionnées selon les paramètres
+         du domaine définis dans la barre de contrôle.
+         Les propriétés liées au ViewModel sont :
+           - Series : les séries de points à tracer
+           - XAxes / YAxes : configuration des axes
+         Zoom horizontal activé.
+    ============================================================ -->
+    <lvc:CartesianChart
+        Series="{Binding Series}"
+        XAxes="{Binding XAxes}"
+        YAxes="{Binding YAxes}"
+        LegendPosition="Bottom"
+        ZoomMode="X"
+        Padding="20" />
+  </DockPanel>
+</UserControl>

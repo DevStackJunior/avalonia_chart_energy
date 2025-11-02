@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\services\\csvdataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:services\\csvdataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\viewmodels\\liveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:viewmodels\\liveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\views\\chartview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:views\\chartview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\views\\functionview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:views\\functionview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\views\\liveview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:views\\liveview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\views\\importdialog.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:views\\importdialog.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\apercu.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:apercu.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\services\\datatransformationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:services\\datatransformationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\services\\errorhandlerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:services\\errorhandlerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\services\\exceldataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:services\\exceldataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\viewmodels\\importviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:viewmodels\\importviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\viewmodels\\functionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:viewmodels\\functionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|c:\\users\\full stack dev\\downloads\\chart_energy-plot-official\\chart_energy\\viewmodels\\chartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05C7DA03-0D61-4809-A063-92E17756FE08}|Chart_Energy.csproj|solutionrelative:viewmodels\\chartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "MainWindow.axaml",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\MainWindow.axaml",
+              "RelativeToolTip": "MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-02T13:32:55.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ImportDialog.axaml",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Views\\ImportDialog.axaml",
+              "RelativeDocumentMoniker": "Views\\ImportDialog.axaml",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Views\\ImportDialog.axaml",
+              "RelativeToolTip": "Views\\ImportDialog.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-02T12:54:56.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LiveView.axaml",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Views\\LiveView.axaml",
+              "RelativeDocumentMoniker": "Views\\LiveView.axaml",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Views\\LiveView.axaml",
+              "RelativeToolTip": "Views\\LiveView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-02T12:54:59.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FunctionView.axaml",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Views\\FunctionView.axaml",
+              "RelativeDocumentMoniker": "Views\\FunctionView.axaml",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Views\\FunctionView.axaml",
+              "RelativeToolTip": "Views\\FunctionView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-02T12:54:53.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChartView.axaml",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Views\\ChartView.axaml",
+              "RelativeDocumentMoniker": "Views\\ChartView.axaml",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Views\\ChartView.axaml",
+              "RelativeToolTip": "Views\\ChartView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-02T09:29:23.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LiveViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\ViewModels\\LiveViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LiveViewModel.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\ViewModels\\LiveViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LiveViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:03:26.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:08:07.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Services\\ApiService.cs",
+              "RelativeToolTip": "Services\\ApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:48:57.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CsvDataLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Services\\CsvDataLoader.cs",
+              "RelativeDocumentMoniker": "Services\\CsvDataLoader.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Services\\CsvDataLoader.cs",
+              "RelativeToolTip": "Services\\CsvDataLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:00:38.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:34:26.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\GlobalUsings.cs",
+              "RelativeToolTip": "GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:32:53.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\App.axaml",
+              "RelativeDocumentMoniker": "App.axaml",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\App.axaml",
+              "RelativeToolTip": "App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-02T13:31:59.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Apercu.md",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Apercu.md",
+              "RelativeDocumentMoniker": "Apercu.md",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Apercu.md",
+              "RelativeToolTip": "Apercu.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-02T13:32:02.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DataTransformationService.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Services\\DataTransformationService.cs",
+              "RelativeDocumentMoniker": "Services\\DataTransformationService.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Services\\DataTransformationService.cs",
+              "RelativeToolTip": "Services\\DataTransformationService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwMUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:22:46.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ErrorHandlerService.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Services\\ErrorHandlerService.cs",
+              "RelativeDocumentMoniker": "Services\\ErrorHandlerService.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Services\\ErrorHandlerService.cs",
+              "RelativeToolTip": "Services\\ErrorHandlerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:15:04.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ExcelDataLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Services\\ExcelDataLoader.cs",
+              "RelativeDocumentMoniker": "Services\\ExcelDataLoader.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\Services\\ExcelDataLoader.cs",
+              "RelativeToolTip": "Services\\ExcelDataLoader.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAQwOIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:12:56.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ImportViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\ViewModels\\ImportViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ImportViewModel.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\ViewModels\\ImportViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ImportViewModel.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAJ8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:08:40.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ChartViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\ViewModels\\ChartViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ChartViewModel.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\ViewModels\\ChartViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ChartViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:55:12.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FunctionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\ViewModels\\FunctionViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\FunctionViewModel.cs",
+              "ToolTip": "C:\\Users\\Full Stack Dev\\Downloads\\Chart_Energy-Plot-Official\\chart_energy\\ViewModels\\FunctionViewModel.cs",
+              "RelativeToolTip": "ViewModels\\FunctionViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwAIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:55:52.396Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

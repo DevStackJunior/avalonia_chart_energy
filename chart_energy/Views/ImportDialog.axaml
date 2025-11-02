@@ -1,0 +1,115 @@
+<UserControl
+    x:Class="Chart_Energy.Views.ImportDialog"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="using:Chart_Energy.ViewModels"
+    xmlns:dg="clr-namespace:Avalonia.Controls;assembly=Avalonia.Controls.DataGrid"
+    x:DataType="vm:ImportViewModel">
+
+  <!-- Définition du contexte de données : instance du ViewModel ImportViewModel -->
+  <UserControl.DataContext>
+    <vm:ImportViewModel/>
+  </UserControl.DataContext>
+
+  <!-- 
+    Grille principale contenant l'ensemble des éléments de la boîte de dialogue d'importation.
+    Organisation :
+      - Ligne 0 : boutons d’action (importer, appliquer, effacer)
+      - Ligne 1 : affichage des erreurs éventuelles
+      - Ligne 2 : nom du fichier sélectionné
+      - Ligne 3 : aperçu des données importées (DataGrid)
+      - Ligne 4 : statut de l’importation
+  -->
+  <Grid Margin="12">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="*"/>
+      <RowDefinition Height="Auto"/>
+    </Grid.RowDefinitions>
+
+    <!-- ===============================================================
+         BARRE D’ACTIONS PRINCIPALES (Row 0)
+         
+         Contient les boutons pour :
+           - Sélectionner un fichier CSV ou XLSX
+           - Appliquer et fermer la fenêtre
+           - Effacer l’état courant
+         Les deux premiers boutons utilisent des gestionnaires d’événements
+         côté code-behind (OnSelectCsvFileClick, OnSelectXlsxFileClick).
+    =============================================================== -->
+    <WrapPanel Grid.Row="0" ItemHeight="32" Orientation="Horizontal" ItemSpacing="8">
+      <Button Content="Select CSV..." Click="OnSelectCsvFileClick"/>
+      <Button Content="Select XLSX..." Click="OnSelectXlsxFileClick"/>
+
+      <Separator Width="12"/>
+
+      <Button Content="Apply and Close"
+              Command="{Binding AcceptCommand}"
+              IsEnabled="{Binding CanAccept}"/>
+      <Button Content="Clear" Command="{Binding ClearCommand}"/>
+    </WrapPanel>
+
+    <!-- ===============================================================
+         MESSAGE D’ERREUR (Row 1)
+         
+         S’affiche uniquement si HasError = true.
+         Contient le texte de l’erreur provenant du ViewModel.
+    =============================================================== -->
+    <Border Grid.Row="1"
+            Background="#33FF0000"
+            CornerRadius="6"
+            Padding="8"
+            Margin="0,10,0,10"
+            IsVisible="{Binding HasError}">
+      <TextBlock Text="{Binding ErrorMessage}" />
+    </Border>
+
+    <!-- ===============================================================
+         INFORMATIONS SUR LE FICHIER (Row 2)
+         
+         Affiche le chemin complet du fichier sélectionné
+         dans un texte en gras.
+    =============================================================== -->
+    <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="8" Margin="0,0,0,8">
+      <TextBlock Text="Selected file:"/>
+      <TextBlock Text="{Binding FilePath}" FontWeight="Bold"/>
+    </StackPanel>
+
+    <!-- ===============================================================
+         TABLEAU D’APERÇU (Row 3)
+         
+         DataGrid affichant les premières lignes du fichier importé.
+         Liaison à PreviewRows (ObservableCollection de LoadRecord).
+         Colonnes générées automatiquement, lecture seule activée.
+    =============================================================== -->
+    <Border Grid.Row="3" BorderBrush="#DDD" BorderThickness="1" CornerRadius="6">
+      <dg:DataGrid
+          AutoGenerateColumns="True"
+          ItemsSource="{Binding PreviewRows}"
+          IsReadOnly="True"
+          GridLinesVisibility="All"
+          HorizontalAlignment="Stretch"
+          VerticalAlignment="Stretch"
+          RowHeight="28"
+          HeadersVisibility="All"
+          CanUserReorderColumns="True"
+          CanUserResizeColumns="True"
+          CanUserSortColumns="True"
+          ColumnWidth="*"/>
+    </Border>
+
+    <!-- ===============================================================
+         STATUT D’IMPORTATION (Row 4)
+         
+         Affiche :
+           - L’état courant (Idle, Loading, Loaded, Error)
+           - Le nombre de lignes détectées dans le fichier.
+    =============================================================== -->
+    <StackPanel Grid.Row="4" Orientation="Horizontal" Spacing="10" Margin="0,10,0,0">
+      <TextBlock Text="{Binding Status}" />
+      <TextBlock Text="{Binding RowCountText}" />
+    </StackPanel>
+  </Grid>
+</UserControl>

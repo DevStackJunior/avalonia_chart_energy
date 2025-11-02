@@ -1,0 +1,39 @@
+<UserControl
+    x:Class="Chart_Energy.Views.ChartView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.Avalonia;assembly=LiveChartsCore.SkiaSharpView.Avalonia"
+    xmlns:vm="clr-namespace:Chart_Energy.ViewModels"
+    x:DataType="vm:ChartViewModel">
+
+  <!-- DataContext : instance du ViewModel utilisé pour les bindings -->
+  <UserControl.DataContext>
+    <vm:ChartViewModel/>
+  </UserControl.DataContext>
+
+  <!-- Grille principale : ligne 0 = barre de contrôle, ligne 1 = graphique -->
+  <Grid Margin="12" RowDefinitions="Auto,*">
+
+    <!-- Barre de contrôle (sélection d'échelle + nom de la source) -->
+    <StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="8" HorizontalAlignment="Center">
+      <TextBlock Text="Scale:" VerticalAlignment="Center"/>
+
+      <!-- ComboBox : liste des échelles disponibles ; liaison bidirectionnelle sur Scale -->
+      <ComboBox ItemsSource="{Binding ScaleOptions}"
+                SelectedItem="{Binding Scale, Mode=TwoWay}"
+                MinWidth="120"/>
+
+      <!-- Affichage du nom de la source de données courante -->
+      <Border Margin="8,0,0,0" Padding="6,2" CornerRadius="6" Background="#0F000000">
+        <TextBlock Text="{Binding SourceName}" />
+      </Border>
+    </StackPanel>
+
+    <!-- Graphique LiveCharts : séries et axes liés au ViewModel ; zoom horizontal activé -->
+    <lvc:CartesianChart Grid.Row="1"
+                        Series="{Binding ChartSeries}"
+                        XAxes="{Binding XAxes}"
+                        YAxes="{Binding YAxes}"
+                        ZoomMode="X" />
+  </Grid>
+</UserControl>

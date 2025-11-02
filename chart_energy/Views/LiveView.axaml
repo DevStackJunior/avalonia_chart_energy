@@ -1,0 +1,52 @@
+<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.Avalonia;assembly=LiveChartsCore.SkiaSharpView.Avalonia"
+    xmlns:vm="using:Chart_Energy.ViewModels"
+    x:Class="Chart_Energy.Views.LiveView"
+    x:DataType="vm:LiveViewModel">
+
+  <!-- Définition du contexte de données : instance du ViewModel LiveViewModel -->
+  <UserControl.DataContext>
+    <vm:LiveViewModel />
+  </UserControl.DataContext>
+
+  <!-- 
+    Structure principale de la vue : 
+    - DockPanel servant de conteneur global
+    - Une barre d’informations en haut
+    - Un graphique LiveCharts affichant la consommation d’énergie en temps réel
+  -->
+  <DockPanel Margin="12">
+
+    <!-- ===============================================================
+         BARRE D’INFORMATIONS SUPÉRIEURE
+         
+         Indique à l’utilisateur la fréquence de mise à jour du graphique.
+         Le texte est statique ici, mais pourrait être rendu dynamique
+         si le ViewModel gérait plusieurs intervalles d’échantillonnage.
+    =============================================================== -->
+    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="12">
+      <TextBlock Text="Real-time: 1s interval, 10 min window" />
+    </StackPanel>
+
+    <!-- ===============================================================
+         GRAPHIQUE PRINCIPAL EN TEMPS RÉEL
+         
+         Utilise LiveCharts pour afficher la consommation d’énergie 
+         mesurée à intervalles réguliers.
+         Les propriétés sont liées au ViewModel :
+           - Series : données du graphique (points mis à jour en direct)
+           - XAxes / YAxes : configuration des axes (temps, valeurs)
+         Le zoom est désactivé car la fenêtre glissante de 10 min 
+         est gérée automatiquement par le ViewModel.
+    =============================================================== -->
+    <lvc:CartesianChart
+        Series="{Binding Series}"
+        XAxes="{Binding XAxes}"
+        YAxes="{Binding YAxes}"
+        LegendPosition="Bottom"
+        ZoomMode="None"
+        Padding="20" />
+  </DockPanel>
+</UserControl>

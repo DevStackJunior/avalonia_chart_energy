@@ -1,0 +1,111 @@
+<!-- ===============================================================
+     FICHIER : MainWindow.axaml
+     PROJET  : Chart_Energy
+     OBJET   : Fenêtre principale de l’application.
+                - Contient la barre de titre personnalisée
+                - Gère la navigation via des onglets (Live, History, Functions)
+     =============================================================== -->
+
+<Window 
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:views="clr-namespace:Chart_Energy.Views"
+    mc:Ignorable="d"
+    x:Class="Chart_Energy.MainWindow"
+    Title="Dynamic Energy Load Chart"
+    Width="1100"
+    Height="700"
+    MinWidth="900"
+    MinHeight="600"
+    WindowStartupLocation="CenterScreen">
+
+  <!-- 
+    Conteneur principal : DockPanel
+    
+    Structure de la fenêtre :
+      - Bande supérieure : en-tête sombre (titre de l’application)
+      - Bande inférieure : version / build info
+      - Zone centrale : onglets (Live, History, Functions)
+  -->
+  <DockPanel>
+
+    <!-- ===============================================================
+         BARRE SUPÉRIEURE (Header)
+         
+         Contient le nom et le sous-titre de l’application.
+         Couleur de fond sombre pour contraster avec le contenu principal.
+    =============================================================== -->
+    <Border DockPanel.Dock="Top" Background="#2D2D30" Padding="10" Height="48">
+      <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+        <!-- Titre principal -->
+        <TextBlock Text="⚡ ChartEnergy" Foreground="White" FontWeight="Bold" FontSize="18"/>
+        <!-- Sous-titre -->
+        <TextBlock Text=" — Energy Load Visualizer" Foreground="#AAAAAA" Margin="8,0,0,0"/>
+      </StackPanel>
+    </Border>
+
+    <!-- ===============================================================
+         BARRE INFÉRIEURE (Footer)
+         
+         Affiche des informations de version.
+         Alignée à droite, police réduite et couleur grisée.
+    =============================================================== -->
+    <Border DockPanel.Dock="Bottom" Background="Transparent" Padding="4,2">
+      <TextBlock Text="Build 1.0.0"
+                 Foreground="#888"
+                 FontSize="10"
+                 HorizontalAlignment="Right"/>
+    </Border>
+
+    <!-- ===============================================================
+         CONTENU PRINCIPAL (Onglets)
+         
+         Gère la navigation entre les trois vues principales :
+           1. Live : Données API temps réel
+           2. History : Données importées (CSV/XLSX)
+           3. Functions : Visualisation de fonctions mathématiques
+    =============================================================== -->
+    <TabControl Margin="0" Padding="0">
+
+      <!-- =========================================================
+           ONGLET 1 : Live (API temps réel)
+           
+           Contient la vue LiveView (rafraîchie en continu par le ViewModel).
+      ========================================================= -->
+      <TabItem Header="Live (Daily API)">
+        <views:LiveView />
+      </TabItem>
+
+      <!-- =========================================================
+           ONGLET 2 : History (CSV/XLSX)
+           
+           Contient la vue ChartView pour visualiser les données importées.
+           Une barre supérieure permet d’ouvrir la boîte de dialogue d’import.
+      ========================================================= -->
+      <TabItem Header="History (CSV/XLSX)">
+        <DockPanel>
+
+          <!-- Barre supérieure avec le bouton d’importation -->
+          <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="8" Margin="12">
+            <Button Content="Import…" Click="OnImportClick"/>
+          </StackPanel>
+
+          <!-- Graphique historique -->
+          <views:ChartView x:Name="ChartViewHost" />
+        </DockPanel>
+      </TabItem>
+
+      <!-- =========================================================
+           ONGLET 3 : Functions
+           
+           Affiche la vue FunctionView permettant de tracer
+           plusieurs fonctions mathématiques dynamiquement.
+      ========================================================= -->
+      <TabItem Header="Functions">
+        <views:FunctionView />
+      </TabItem>
+    </TabControl>
+  </DockPanel>
+</Window>
